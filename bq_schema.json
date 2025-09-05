@@ -1,0 +1,22 @@
+{
+  "BigQuery Schema": [
+    {
+      "name": "user_id",
+      "type": "STRING",
+      "mode": "REQUIRED",
+      "description": "Unique identifier for each user"
+    },
+    {
+      "name": "event_type",
+      "type": "STRING",
+      "mode": "REQUIRED",
+      "description": "Type of event (opened_email, clicked_link, etc.)"
+    },
+    {
+      "name": "event_timestamp",
+      "type": "TIMESTAMP",
+      "mode": "REQUIRED",
+      "description": "Timestamp when the event occurred"
+    }
+  ]
+}

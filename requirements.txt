@@ -1,0 +1,12 @@
+# Data Generation
+pandas>=2.0.0
+faker>=20.0.0
+
+# BigQuery
+google-cloud-bigquery>=3.11.0
+google-auth>=2.17.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+
+# Optional: For better performance
+pyarrow>=10.0.0
